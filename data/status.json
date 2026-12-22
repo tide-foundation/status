@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-22T18:36:30.261Z",
-  "status": "degraded",
-  "up": 24,
+  "updatedAt": "2026-12-22T23:31:50.465Z",
+  "status": "operational",
+  "up": 25,
   "total": 25,
-  "avgMs": 558,
+  "avgMs": 825,
   "uptime24h": 100,
   "uptime7d": 100,
   "uptime90d": 100,
