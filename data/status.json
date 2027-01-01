@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2027-01-01T03:09:05.673Z",
+  "updatedAt": "2027-01-01T10:59:28.189Z",
   "status": "operational",
   "up": 25,
   "total": 25,
-  "avgMs": 1000,
+  "avgMs": 766,
   "uptime24h": 100,
   "uptime7d": 100,
   "uptime90d": 100,
